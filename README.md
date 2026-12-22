@@ -1,5 +1,7 @@
 # EeseRent - Car Rental System
 
+> Historical PHP learning project; not maintained as a production-ready deployment.
+
 A web-based car rental application that allows users to browse, search, and book cars for rental. The system features user authentication, car browsing by category, booking management, and an admin dashboard.
 
 ## Features
@@ -60,9 +62,10 @@ A web-based car rental application that allows users to browse, search, and book
      http://localhost/car-rental/Home.php
      ```
 
-3. **Default Admin Credentials**
-   - Email: admin@gmail.com
-   - Password: Zz187702@$
+3. **Local administrator setup**
+   - Use a disposable local database and configure your own test administrator.
+   - Never reuse seeded demo credentials on an internet-facing installation.
+
 
 ## Directory Structure
 
